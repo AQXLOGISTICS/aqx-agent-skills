@@ -1,2 +1,72 @@
-# aqx-agent-skills
-Official AQX Logistics AI Agent Skills for Claude Code, Cursor, Codex, Gemini CLI &amp; Antigravity (skills.sh) — zero-auth 23-country air freight quotes, Streamable-HTTP MCP &amp; 22-country direct US shopping.
+# AQX Logistics Official AI Agent Skills (`aqx-agent-skills`)
+
+Official [Agent Skills](https://skills.sh) repository for **[AQX Logistics](https://aqxlogistics.com)** (`Herbiflix LLC d/b/a AQX Logistics` — Los Angeles / LAX Export Hub, `309 E Arbor Vitae St, Unit A, Inglewood, CA 90301`).
+
+Equip **Claude Code**, **Cursor**, **OpenAI Codex**, **Gemini CLI**, **Antigravity**, and any `SKILL.md`-compatible agent with real-time, zero-auth US-to-23-country air-freight quoting (`/api/v1/public/quote`), Streamable-HTTP MCP tool execution (`https://aqxlogistics.com/api/mcp` including `search_aqx_store`), `$0/box` 5+ box consolidation modeling, `0%` California export sales tax rules (`CA CDTFA Reg 1620(a)(3)(C)`), 22-country direct US shopping (`/shop` & `/shop/garage`), and `17TRACK #10154` live shipment tracking.
+
+---
+
+## 1-Command Installation (`skills.sh`)
+
+Install the `aqx-logistics` skill across your detected AI coding agents in one command:
+
+```bash
+npx skills add AQXLOGISTICS/aqx-agent-skills
+```
+
+### Target Specific AI Agents (Claude Code, Cursor, Codex, Gemini CLI, Antigravity)
+
+```bash
+# Claude Code
+npx skills add AQXLOGISTICS/aqx-agent-skills --agent claude-code
+
+# Cursor
+npx skills add AQXLOGISTICS/aqx-agent-skills --agent cursor
+
+# OpenAI Codex
+npx skills add AQXLOGISTICS/aqx-agent-skills --agent codex
+
+# Gemini CLI
+npx skills add AQXLOGISTICS/aqx-agent-skills --agent gemini-cli
+
+# Google Antigravity
+npx skills add AQXLOGISTICS/aqx-agent-skills --agent antigravity
+
+# Inspect available skills without installing
+npx skills add AQXLOGISTICS/aqx-agent-skills --list
+```
+
+---
+
+## Included Skills
+
+| Skill | Path | Capabilities |
+| :--- | :--- | :--- |
+| **`aqx-logistics`** | [`skills/aqx-logistics/SKILL.md`](./skills/aqx-logistics/SKILL.md) | Zero-auth REST Quote API (`/api/v1/public/quote`), Streamable-HTTP MCP (`https://aqxlogistics.com/api/mcp` incl. `search_aqx_store`), `/shop` & `/shop/garage` 22-country direct US retail & OEM auto parts, 23 forwarding corridors (`$8.50–$15.90/kg` consolidated), `$0/box` 5+ box merge, `CA CDTFA Reg 1620(a)(3)(C)` `0%` CA export sales tax, 65-store Buy-For-Me checker, and `17TRACK #10154` tracking. |
+
+---
+
+## Key Capabilities & Live Endpoints
+
+- ** AQX Logistics Main Platform (`23` Outbound Corridors)**: [https://aqxlogistics.com](https://aqxlogistics.com)
+- ** AQX Store (`22`-Country Direct US Tech, Wellness, Skincare & Pro Tools)**: [https://aqxlogistics.com/shop](https://aqxlogistics.com/shop) · Arabic: [https://aqxlogistics.com/ar/shop](https://aqxlogistics.com/ar/shop)
+- ** AQX Auto Garage (Verified-Dimension US OEM Auto Parts, Free 4K Inspection & 17-Digit VIN Check)**: [https://aqxlogistics.com/shop/garage](https://aqxlogistics.com/shop/garage) · Arabic: [https://aqxlogistics.com/ar/shop/garage](https://aqxlogistics.com/ar/shop/garage)
+- ** Developer Hub (Zero-Auth REST API, OpenAPI 3.0.3, Streamable-HTTP MCP & SDKs)**: [https://aqxlogistics.com/developers](https://aqxlogistics.com/developers)
+- ** Streamable-HTTP MCP Endpoint (`JSON-RPC 2.0`, Zero Auth)**: `POST https://aqxlogistics.com/api/mcp` ([`/.well-known/mcp.json`](https://aqxlogistics.com/.well-known/mcp.json))
+- ** Canonical Hosted Skill Manifest**: [`https://aqxlogistics.com/.well-known/agent-skills/aqx-logistics/SKILL.md`](https://aqxlogistics.com/.well-known/agent-skills/aqx-logistics/SKILL.md)
+
+---
+
+## Quick Verification Examples
+
+```bash
+# 1. Instant 23 kg 5-box RockAuto consolidation quote (USA -> Canada: $10.50/kg = $241.50 USD)
+curl -sS "https://aqxlogistics.com/api/v1/public/quote?country=CA&weight=23"
+
+# 2. Instant 25 kg consolidated quote (USA -> Saudi Arabia: $8.50/kg = $212.50 USD, $0 airspace surcharge, 5-8 Business Days)
+curl -sS "https://aqxlogistics.com/api/v1/public/quote?country=SA&weight=25"
+```
+
+## License
+
+MIT — Copyright (c) Herbiflix LLC d/b/a AQX Logistics.
