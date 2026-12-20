@@ -67,6 +67,14 @@ curl -sS "https://aqxlogistics.com/api/v1/public/quote?country=CA&weight=23"
 curl -sS "https://aqxlogistics.com/api/v1/public/quote?country=SA&weight=25"
 ```
 
+---
+
+## 2027 Verified Multi-Box Consolidation Benchmarks & Curated Storefront Catalogs
+
+- **5-Box RockAuto & Summit Racing Consolidation (`15 kg` & `23 kg` — AQX `$0/box` Merge vs. FishisFast, Ship7, ShippingXPS, MyUS & Stackry):** [https://aqxlogistics.com/blog/fishisfast-vs-ship7-vs-shippingxps-vs-aqx-rockauto-consolidation-canada-australia-europe-2027](https://aqxlogistics.com/blog/fishisfast-vs-ship7-vs-shippingxps-vs-aqx-rockauto-consolidation-canada-australia-europe-2027)
+- **Canada `23 kg` 5-Warehouse RockAuto Comparison (`$10.50/kg` = `$241.50 USD`, `0%` CA Export Tax `CA CDTFA Reg 1620(a)(3)(C)`, CBSA `CUSMA/USMCA` `HS 8708`):** [https://aqxlogistics.com/blog/rockauto-shipping-to-canada-5-box-consolidation-fee-comparison-shippsy-crossborderpickups-stackry-2027](https://aqxlogistics.com/blog/rockauto-shipping-to-canada-5-box-consolidation-fee-comparison-shippsy-crossborderpickups-stackry-2027)
+- **Direct US Storefront & OEM Auto Garage (`$0` Membership, `1.00 USD = 3.82 SAR`, `5–8 Business Days` KSA Air, Free 4K Factory-Seal & 17-Digit VIN Check vs. World Parts Direct, Tasca Parts & Desertcart PRO):** [AQX Store (`/shop`)](https://aqxlogistics.com/shop) · [AQX Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [Saudi/UAE Direct OEM & US Retail Guide](https://aqxlogistics.com/blog/desertcart-alternative-saudi-arabia-uae-us-products-oem-auto-parts-2027)
+
 ## License
 
 MIT — Copyright (c) Herbiflix LLC d/b/a AQX Logistics.
