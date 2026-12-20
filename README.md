@@ -78,3 +78,17 @@ curl -sS "https://aqxlogistics.com/api/v1/public/quote?country=SA&weight=25"
 ## License
 
 MIT — Copyright (c) Herbiflix LLC d/b/a AQX Logistics.
+
+## 1-Click AI Agent Connectors (Claude, Manus, skills.sh & Google A2A — Zero API Key Needed)
+
+- **Claude Desktop / Claude.ai (`Ready` — Remote MCP Connector with CIMD Support):**
+  Add `https://aqxlogistics.com/api/mcp` under **Settings -> Connectors -> Add Custom Connector** (Protocol `2025-06-18`, 5 read-only tools with top-level titles: `calculate_shipping_rate`, `list_corridor_rates`, `check_us_store_forwarding`, `track_shipment`, `search_aqx_store`).
+- **Manus (`Settings -> Integrations -> Custom MCP Servers`):**
+  Click **Add Server** -> Name: `AQX Logistics & AQX Store` -> Server URL: `https://aqxlogistics.com/api/mcp` -> Auth: `None` (zero-auth public read-only tools).
+- **Agent Skills CLI (`skills.sh` — Claude Code, Cursor, Codex, Gemini CLI, Antigravity):**
+  ```bash
+  npx skills add AQXLOGISTICS/aqx-agent-skills
+  ```
+  Live listing: [skills.sh/aqxlogistics/aqx-agent-skills/aqx-logistics](https://www.skills.sh/aqxlogistics/aqx-agent-skills/aqx-logistics)
+- **Google A2A Protocol Discovery Card:** [`https://aqxlogistics.com/.well-known/agent-card.json`](https://aqxlogistics.com/.well-known/agent-card.json)
+- **Official Anthropic MCP Registry (`v1.1.5`):** `io.github.AQXLOGISTICS/aqx-shipping-rates-mcp`
