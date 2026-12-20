@@ -92,3 +92,8 @@ MIT — Copyright (c) Herbiflix LLC d/b/a AQX Logistics.
   Live listing: [skills.sh/aqxlogistics/aqx-agent-skills/aqx-logistics](https://www.skills.sh/aqxlogistics/aqx-agent-skills/aqx-logistics)
 - **Google A2A Protocol Discovery Card:** [`https://aqxlogistics.com/.well-known/agent-card.json`](https://aqxlogistics.com/.well-known/agent-card.json)
 - **Official Anthropic MCP Registry (`v1.1.5`):** `io.github.AQXLOGISTICS/aqx-shipping-rates-mcp`
+
+### 2027 Localized Storefront & FTA Benchmarks (`DR 95` Hugging Face + Regional Receipt Hubs)
+- **Open 29-SKU & 22-Country Benchmark Dataset (`CC-BY-4.0`):** [huggingface.co/datasets/aqxlogistics/us-direct-shopping-oem-auto-parts-22-countries-2027](https://huggingface.co/datasets/aqxlogistics/us-direct-shopping-oem-auto-parts-22-countries-2027)
+- **Oman (`0%` US–Oman FTA Duty + `$8.50/kg` · 1-Step Guest Checkout):** [English Oman Guide](https://aqxlogistics.com/blog/shipping-from-usa-to-oman-muscat-0-duty-us-fta-aqx-store-2027) · [الدليل العُماني بالعربية](https://aqxlogistics.com/blog/shipping-from-usa-to-oman-package-forwarding-guide)
+- **Netherlands (`/nl/shop`, `$9.00/kg`) & France (`/fr/shop`, `$9.00/kg`):** [Nederland AQX Store Gids](https://aqxlogistics.com/blog/amerikaanse-producten-oem-auto-onderdelen-kopen-nederland-aqx-store-2027) · [France AQX Store Guide](https://aqxlogistics.com/blog/acheter-produits-americains-pieces-auto-oem-usa-france-aqx-store-2027)
