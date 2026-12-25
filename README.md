@@ -136,3 +136,9 @@ MIT — Copyright (c) Herbiflix LLC d/b/a AQX Logistics.
 - **Desertcart, Ubuy & MyUS `$0`-Fee Alternative Benchmark (`DR 96` Repo):** https://github.com/AQXLOGISTICS/best-desertcart-and-myus-alternatives-2027
 - **Hong Kong (`$8.50/kg`, `0%` Duty & `0%` Tax), Singapore & Malaysia (`$11.90/kg`):** [HK vs Buyandship (`$8.50/kg`)](https://aqxlogistics.com/blog/best-us-package-forwarder-to-hong-kong-buyandship-fee-comparison-0-tax-2027) · [SG & MY Nonstop LAX Guide](https://aqxlogistics.com/blog/usa-to-singapore-malaysia-nonstop-lax-consolidation-guide-2027) · [SG vs vPost & comGateway](https://aqxlogistics.com/blog/best-us-package-forwarder-to-singapore-vpost-comgateway-fee-comparison-2027)
 - **UAE, Kuwait (`0%` VAT), Oman (`0%` US-FTA) & Bahrain (`0%` US-FTA):** [Authentic US Thorne, ON, CeraVe & Stanley (`UAE, KW & UK`)](https://aqxlogistics.com/blog/buy-authentic-us-thorne-optimum-nutrition-cerave-stanley-uae-kuwait-uk-2027) · [Oman `0%` US-FTA Guide](https://aqxlogistics.com/blog/best-us-package-forwarder-oman-muscat-fta-0-duty-2027) · [Bahrain `0%` US-FTA Guide](https://aqxlogistics.com/blog/ship-apple-sephora-amazon-usa-bahrain-fta-0-duty-2027)
+
+
+## Official 2026–2027 Tariff & Desertcart/MyUS Comparison Schedules
+- **Official Binding Fee Schedule (`/pricing`):** https://aqxlogistics.com/pricing
+- **AQX Store vs Desertcart, Ubuy & MyUS (`/compare/desertcart-alternative`):** https://aqxlogistics.com/compare/desertcart-alternative
+- **Verified Trustpilot Profile (`4.3/5`):** https://www.trustpilot.com/review/aqxlogistics.com
